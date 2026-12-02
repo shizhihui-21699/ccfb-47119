@@ -1,0 +1,338 @@
+[
+  {
+    "code": "HB-I-01",
+    "name": "扭握大回环(扭臂握向后大回环)",
+    "group": "LongSwing",
+    "difficulty": "B",
+    "isFlight": false,
+    "isDismount": false
+  },
+  {
+    "code": "HB-I-02",
+    "name": "反握大回环",
+    "group": "LongSwing",
+    "difficulty": "B",
+    "isFlight": false,
+    "isDismount": false
+  },
+  {
+    "code": "HB-I-03",
+    "name": "单臂大回环(单臂转体)",
+    "group": "LongSwing",
+    "difficulty": "C",
+    "isFlight": false,
+    "isDismount": false
+  },
+  {
+    "code": "HB-I-04",
+    "name": "单臂大回环转体360°成扭握(李宁正吊类)",
+    "group": "LongSwing",
+    "difficulty": "D",
+    "isFlight": false,
+    "isDismount": false
+  },
+  {
+    "code": "HB-I-05",
+    "name": "大回环转体180°成扭握",
+    "group": "LongSwing",
+    "difficulty": "C",
+    "isFlight": false,
+    "isDismount": false
+  },
+  {
+    "code": "HB-I-06",
+    "name": "跳转540°成扭握(跳转540)",
+    "group": "LongSwing",
+    "difficulty": "D",
+    "isFlight": false,
+    "isDismount": false
+  },
+  {
+    "code": "HB-I-07",
+    "name": "大回环跳转360°(跳转360)",
+    "group": "LongSwing",
+    "difficulty": "C",
+    "isFlight": false,
+    "isDismount": false
+  },
+  {
+    "code": "HB-I-08",
+    "name": "阿德尔转体(Adlerson,大回环转体成扭握再接)",
+    "group": "LongSwing",
+    "difficulty": "E",
+    "isFlight": false,
+    "isDismount": false
+  },
+  {
+    "code": "HB-II-01",
+    "name": "特卡切夫(分腿腾越, Tkatchev)",
+    "group": "Flight",
+    "difficulty": "D",
+    "isFlight": true,
+    "isDismount": false
+  },
+  {
+    "code": "HB-II-02",
+    "name": "特卡切夫(屈体, Tkatchev piked)",
+    "group": "Flight",
+    "difficulty": "E",
+    "isFlight": true,
+    "isDismount": false
+  },
+  {
+    "code": "HB-II-03",
+    "name": "特卡切夫(直体, Tkatchev stretched)",
+    "group": "Flight",
+    "difficulty": "F",
+    "isFlight": true,
+    "isDismount": false
+  },
+  {
+    "code": "HB-II-04",
+    "name": "马凯洛夫(Markelov,腾越转体180°再握)",
+    "group": "Flight",
+    "difficulty": "D",
+    "isFlight": true,
+    "isDismount": false
+  },
+  {
+    "code": "HB-II-05",
+    "name": "叶格尔(屈体, Jaeger piked)",
+    "group": "Flight",
+    "difficulty": "D",
+    "isFlight": true,
+    "isDismount": false
+  },
+  {
+    "code": "HB-II-06",
+    "name": "叶格尔(直体, Jaeger stretched)",
+    "group": "Flight",
+    "difficulty": "E",
+    "isFlight": true,
+    "isDismount": false
+  },
+  {
+    "code": "HB-II-07",
+    "name": "布雷特施耐德(Bretschneider,分腿腾越转体540°)",
+    "group": "Flight",
+    "difficulty": "G",
+    "isFlight": true,
+    "isDismount": false
+  },
+  {
+    "code": "HB-II-08",
+    "name": "科瓦克斯(团身, Kovacs)",
+    "group": "Flight",
+    "difficulty": "D",
+    "isFlight": true,
+    "isDismount": false
+  },
+  {
+    "code": "HB-II-09",
+    "name": "科瓦克斯(屈体, Kovacs piked)",
+    "group": "Flight",
+    "difficulty": "E",
+    "isFlight": true,
+    "isDismount": false
+  },
+  {
+    "code": "HB-II-10",
+    "name": "科瓦克斯(直体, Kovacs stretched)",
+    "group": "Flight",
+    "difficulty": "F",
+    "isFlight": true,
+    "isDismount": false
+  },
+  {
+    "code": "HB-II-11",
+    "name": "盖洛德(Gaylord,腾越越杠再握)",
+    "group": "Flight",
+    "difficulty": "F",
+    "isFlight": true,
+    "isDismount": false
+  },
+  {
+    "code": "HB-II-12",
+    "name": "沃罗宁(Voronin,后摆上腾越转体再握)",
+    "group": "Flight",
+    "difficulty": "E",
+    "isFlight": true,
+    "isDismount": false
+  },
+  {
+    "code": "HB-II-13",
+    "name": "山胁(Yamawaki,腾越转体成反握)",
+    "group": "Flight",
+    "difficulty": "D",
+    "isFlight": true,
+    "isDismount": false
+  },
+  {
+    "code": "HB-II-14",
+    "name": "京格尔(Gienger,后摆腾越转体180°再握)",
+    "group": "Flight",
+    "difficulty": "D",
+    "isFlight": true,
+    "isDismount": false
+  },
+  {
+    "code": "HB-II-15",
+    "name": "马卡洛夫(直体腾越转体180°, Makarov)",
+    "group": "Flight",
+    "difficulty": "E",
+    "isFlight": true,
+    "isDismount": false
+  },
+  {
+    "code": "HB-II-16",
+    "name": "卡西纳(Cassina,直体科瓦克斯转体360°)",
+    "group": "Flight",
+    "difficulty": "G",
+    "isFlight": true,
+    "isDismount": false
+  },
+  {
+    "code": "HB-III-01",
+    "name": "近杠回环(Inbar, 屈体后回环)",
+    "group": "Inbar",
+    "difficulty": "B",
+    "isFlight": false,
+    "isDismount": false
+  },
+  {
+    "code": "HB-III-02",
+    "name": "近杠回环转体180°成扭握",
+    "group": "Inbar",
+    "difficulty": "C",
+    "isFlight": false,
+    "isDismount": false
+  },
+  {
+    "code": "HB-III-03",
+    "name": "近杠回环转体360°",
+    "group": "Inbar",
+    "difficulty": "D",
+    "isFlight": false,
+    "isDismount": false
+  },
+  {
+    "code": "HB-III-04",
+    "name": "后回环(Back Uprise 成支撑)",
+    "group": "Inbar",
+    "difficulty": "C",
+    "isFlight": false,
+    "isDismount": false
+  },
+  {
+    "code": "HB-III-05",
+    "name": "后回环转体180°成扭握",
+    "group": "Inbar",
+    "difficulty": "D",
+    "isFlight": false,
+    "isDismount": false
+  },
+  {
+    "code": "HB-III-06",
+    "name": "前上(Front Uprise 成支撑)",
+    "group": "Inbar",
+    "difficulty": "C",
+    "isFlight": false,
+    "isDismount": false
+  },
+  {
+    "code": "HB-III-07",
+    "name": "前上转体180°",
+    "group": "Inbar",
+    "difficulty": "D",
+    "isFlight": false,
+    "isDismount": false
+  },
+  {
+    "code": "HB-III-08",
+    "name": "德尔切夫(Delta,近杠后切腾越)",
+    "group": "Inbar",
+    "difficulty": "E",
+    "isFlight": true,
+    "isDismount": false
+  },
+  {
+    "code": "HB-IV-01",
+    "name": "后摆下(团身后空翻下)",
+    "group": "Dismount",
+    "difficulty": "A",
+    "isFlight": false,
+    "isDismount": true
+  },
+  {
+    "code": "HB-IV-02",
+    "name": "后回环下(Back Uprise 下)",
+    "group": "Dismount",
+    "difficulty": "B",
+    "isFlight": false,
+    "isDismount": true
+  },
+  {
+    "code": "HB-IV-03",
+    "name": "团身后空翻两周下",
+    "group": "Dismount",
+    "difficulty": "C",
+    "isFlight": false,
+    "isDismount": true
+  },
+  {
+    "code": "HB-IV-04",
+    "name": "屈体后空翻两周下",
+    "group": "Dismount",
+    "difficulty": "D",
+    "isFlight": false,
+    "isDismount": true
+  },
+  {
+    "code": "HB-IV-05",
+    "name": "直体后空翻两周下",
+    "group": "Dismount",
+    "difficulty": "E",
+    "isFlight": false,
+    "isDismount": true
+  },
+  {
+    "code": "HB-IV-06",
+    "name": "团身后空翻两周转体360°下",
+    "group": "Dismount",
+    "difficulty": "E",
+    "isFlight": false,
+    "isDismount": true
+  },
+  {
+    "code": "HB-IV-07",
+    "name": "团身后空翻两周转体720°下",
+    "group": "Dismount",
+    "difficulty": "F",
+    "isFlight": false,
+    "isDismount": true
+  },
+  {
+    "code": "HB-IV-08",
+    "name": "团身后空翻三周下",
+    "group": "Dismount",
+    "difficulty": "F",
+    "isFlight": false,
+    "isDismount": true
+  },
+  {
+    "code": "HB-IV-09",
+    "name": "屈体后空翻三周下",
+    "group": "Dismount",
+    "difficulty": "G",
+    "isFlight": false,
+    "isDismount": true
+  },
+  {
+    "code": "HB-IV-10",
+    "name": "团身后空翻两周转体1080°下(双双1080)",
+    "group": "Dismount",
+    "difficulty": "H",
+    "isFlight": false,
+    "isDismount": true
+  }
+]

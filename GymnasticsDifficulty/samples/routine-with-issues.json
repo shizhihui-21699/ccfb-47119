@@ -1,0 +1,10 @@
+{
+  "apparatus": "HB",
+  "elements": [
+    { "code": "HB-II-01" },
+    { "code": "HB-II-01" },
+    { "code": "HB-II-02", "pauseBefore": true },
+    { "code": "HB-UNKNOWN" },
+    { "code": "HB-I-01" }
+  ]
+}

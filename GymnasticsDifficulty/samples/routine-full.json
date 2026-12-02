@@ -1,0 +1,17 @@
+{
+  "apparatus": "HB",
+  "gymnastId": "G-001",
+  "elements": [
+    { "code": "HB-I-03" },
+    { "code": "HB-III-07" },
+    { "code": "HB-II-01" },
+    { "code": "HB-II-02" },
+    { "code": "HB-I-01" },
+    { "code": "HB-III-01" },
+    { "code": "HB-II-05" },
+    { "code": "HB-II-08" },
+    { "code": "HB-I-02" },
+    { "code": "HB-II-13" },
+    { "code": "HB-IV-10" }
+  ]
+}
